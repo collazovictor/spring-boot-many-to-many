@@ -81,7 +81,6 @@ public class TagController {
       }
       
       // add and create new Tag
-      // added
       tutorial.addTag(tagRequest);
       return tagRepository.save(tagRequest);
     }).orElseThrow(() -> new ResourceNotFoundException("Not found Tutorial with id = " + tutorialId));
